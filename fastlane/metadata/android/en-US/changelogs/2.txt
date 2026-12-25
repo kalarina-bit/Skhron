@@ -1,0 +1,4 @@
+• New logo and icons
+• Seven languages, picked from the device
+• Smoother animations and the predictive back gesture
+• Faster sync: unchanged lists are not downloaded again

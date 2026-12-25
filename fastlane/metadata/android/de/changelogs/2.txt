@@ -1,0 +1,4 @@
+• Neues Logo und neue Symbole
+• Sieben Sprachen nach Systemeinstellung
+• Flüssigere Animationen
+• Schnellerer Abgleich

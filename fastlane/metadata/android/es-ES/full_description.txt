@@ -1,0 +1,11 @@
+<p>Skhron es un mapa de lugares abandonados y subterráneos para exploradores urbanos. Marca búnkeres, túneles, colectores, minas y fábricas y compártelos solo con tu equipo.</p>
+
+<ul>
+<li>15 tipos de lugares con acceso, peligro, riesgos, fotos e informes.</li>
+<li>Cada lugar lo ves solo tú, tu equipo o todos.</li>
+<li>Funciona sin conexión: los lugares nuevos se envían después y puedes descargar zonas del mapa.</li>
+<li>Avisa a alguien de adónde vas y cuándo vuelves.</li>
+<li>Exportación GPX, filtros, favoritos y mapa nocturno.</li>
+</ul>
+
+<p>Gratis y de código abierto (GPL-3.0). Sin anuncios ni analíticas. Para compartir necesitas tu propio servidor con Docker. No marques instalaciones militares activas ni zonas vigiladas.</p>

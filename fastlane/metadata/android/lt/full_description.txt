@@ -1,0 +1,11 @@
+<p>Skhron – apleistų ir požeminių vietų žemėlapis miesto tyrinėtojams. Žymėk bunkerius, tunelius, kolektorius, šachtas ir gamyklas ir dalinkis tik su savo komanda.</p>
+
+<ul>
+<li>15 vietų tipų: prieiga, pavojus, grėsmės, nuotraukos ir ataskaitos.</li>
+<li>Žymą matai tik tu, tavo komanda arba visi.</li>
+<li>Veikia be ryšio: naujos žymos išsiunčiamos vėliau, žemėlapio sritį galima atsisiųsti.</li>
+<li>Įspėk artimuosius, kur eini ir kada grįši.</li>
+<li>GPX eksportas, filtrai, mėgstamos vietos ir naktinis žemėlapis.</li>
+</ul>
+
+<p>Nemokama, atvirojo kodo (GPL-3.0). Be reklamų ir analitikos. Bendroms žymoms reikia savo „Docker“ serverio. Nežymėk veikiančių karinių ir saugomų objektų.</p>

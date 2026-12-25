@@ -1,0 +1,11 @@
+<p>Skhron is a map of abandoned and underground places for urban explorers. Mark bunkers, tunnels, drains, mines and factories and share them only with your own team.</p>
+
+<ul>
+<li>15 kinds of places with access, danger level, hazards, photos and reports.</li>
+<li>Each place is visible only to you, to your team or to everyone.</li>
+<li>Works without a connection: new places are sent later, map areas can be downloaded.</li>
+<li>Tell someone where you are going and when you will be back.</li>
+<li>GPX export, filters, favourites and a night map.</li>
+</ul>
+
+<p>Free and open source (GPL-3.0). No ads, no analytics. Sharing needs a server that you host yourself with Docker. Do not mark active military or guarded sites.</p>

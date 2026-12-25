@@ -1,0 +1,4 @@
+Solar Icon Set, 480 Design
+https://www.figma.com/community/file/1166831539721848736
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Icons are converted to Android vector drawables, the secondary layer is redrawn as a gradient.

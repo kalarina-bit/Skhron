@@ -1,0 +1,11 @@
+<p>Skhron ist eine Karte verlassener und unterirdischer Orte für Urban Explorer. Markiere Bunker, Tunnel, Kanäle, Bergwerke und Fabriken und teile sie nur mit deinem Team.</p>
+
+<ul>
+<li>15 Arten von Orten mit Zugang, Gefahr, Risiken, Fotos und Berichten.</li>
+<li>Jeden Ort sehen nur du, dein Team oder alle.</li>
+<li>Funktioniert ohne Netz: neue Orte werden später gesendet, Kartenausschnitte lassen sich herunterladen.</li>
+<li>Sag jemandem, wohin du gehst und wann du zurück bist.</li>
+<li>GPX-Export, Filter, Favoriten und Nachtkarte.</li>
+</ul>
+
+<p>Kostenlos und quelloffen (GPL-3.0). Keine Werbung, keine Analyse. Zum Teilen brauchst du einen eigenen Server mit Docker. Bitte keine aktiven Militär- oder Sicherheitsanlagen eintragen.</p>
