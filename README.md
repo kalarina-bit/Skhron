@@ -118,4 +118,4 @@ Skhron is free and ad-free. If you'd like to, you can [support the project](http
 
 ## License
 
-[GPL-3.0-only](LICENSE). Icons: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design (CC BY 4.0). Fonts: Inter and Cormorant Garamond (OFL 1.1). Maps: © OpenStreetMap contributors, OpenFreeMap, OpenTopoMap. See [licenses](licenses).
+App: [GPL-3.0-only](LICENSE). Server: [AGPL-3.0-only](server/LICENSE). Icons: [Solar](https://www.figma.com/community/file/1166831539721848736) by 480 Design (CC BY 4.0). Fonts: Inter and Cormorant Garamond (OFL 1.1). Maps: © OpenStreetMap contributors, OpenFreeMap, OpenTopoMap. See [licenses](licenses).
